@@ -1,0 +1,548 @@
+{
+  "meta": {
+    "title": "THE BLACKTHORN AFFAIR",
+    "subtitle": "A Murder at Ashcombe Hall — Revised Edition",
+    "dateline": "England, December 1928",
+    "caseNumber": "AH-1928-017",
+    "investigator": "Detective Missi",
+    "office": "Ashcombe Police Records Office"
+  },
+  "page0": {
+    "heading": "PAGE 0 — THE CASE BRIEFING",
+    "classification": "CASE CLASSIFICATION: CLOSED-CIRCLE HOMICIDE",
+    "classificationStamp": "CLOSED-CIRCLE HOMICIDE",
+    "to": "To: Detective Missi",
+    "paragraphs": [
+      "Seven people spent the night under the same roof as Sir Edmund Vale. By morning he was dead. The snow has buried the road, the telephone is down, and no one has come or gone.",
+      "Everyone in this house is lying. Most are lying about something that has nothing to do with the murder. Only one person is lying about the murder itself."
+    ],
+    "rulesHeading": "Three rules for the investigation:",
+    "rules": [
+      "A motive is not a method.",
+      "An alibi is only as honest as the clock used to prove it.",
+      "A true fact, placed in the wrong hour, becomes a lie."
+    ],
+    "closing": "The investigation is yours, Detective Missi.",
+    "signature": "— Ashcombe Police Records Office"
+  },
+  "page1": {
+    "heading": "PAGE 1 — CRIME SCENE REPORT",
+    "headerLine": "Case No. AH-1928-017 · Location: Ashcombe Hall, Northumberland · Date: 14 December 1928 · Victim: Sir Edmund Vale, 61",
+    "caseNo": "AH-1928-017",
+    "location": "Ashcombe Hall, Northumberland",
+    "date": "14 December 1928",
+    "victim": "Sir Edmund Vale, 61",
+    "discoveryHeading": "Discovery",
+    "discovery": "At 10:42 PM Mrs Ada Bell, the housekeeper, knocked at the study and received no answer. The door was locked from inside. Mr Thomas Reed, the gardener, helped force it open at 10:48 PM. Sir Edmund was in his leather armchair by the fire, dead.",
+    "roomHeading": "The room",
+    "roomItems": [
+      "Fire still burning; windows shut and latched; curtains drawn.",
+      "A water glass and a small brown medicine bottle on the writing desk.",
+      "A book lying face down beside them (when turned over it proved to be a medical text on poisons, open at the entry for aconite).",
+      "The victim's pocket watch had stopped at 9:17 PM. It was found in his hand, not his pocket.",
+      "The brass study key lay on the carpet beside the chair.",
+      "A black cat, Miso, asleep beneath the curtains, perfectly healthy.",
+      "A small muddy paw print by the eastern window, too small for the old dog Quill.",
+      "The ashes of a burned sheet of paper in the grate, one scrap surviving (see Evidence 06)."
+    ],
+    "medicalHeading": "Medical",
+    "medical": "Dr Elias Marsh first suspected heart failure. He then noted blue-tinged lips, rigid fingers and a numb, tingling look to the mouth. The laboratory later found aconitine. Estimated time of death: 9:30 PM to 10:15 PM. The estimate is rough.",
+    "conditionsHeading": "Conditions",
+    "conditions": "Heavy snow from shortly before 7 PM. Telephone dead from about 8:20 PM. The generator failed twice. No outside visitors.",
+    "conclusionHeading": "Preliminary conclusion",
+    "conclusion": "Homicide. The poison was taken by mouth, apparently unknowingly. All seven people in the house are persons of interest."
+  },
+  "page2": {
+    "heading": "PAGE 2 — SUSPECT PROFILES",
+    "suspects": [
+      {
+        "id": "lady-beatrice",
+        "number": "01",
+        "name": "LADY BEATRICE VALE",
+        "displayName": "Lady Beatrice Vale",
+        "age": 54,
+        "role": "wife",
+        "titleLine": "01 — LADY BEATRICE VALE (54), wife",
+        "summary": "Married twenty-six years. The marriage was once affectionate; latterly Sir Edmund controlled every shilling. She is composed, observant and very good at being underestimated.",
+        "apparentMotive": "The new will would cut her to a modest allowance. The marriage was close to collapse.",
+        "alibi": "In the drawing room 9:00–10:30 PM with Nora, apart from fetching a shawl (\"about five minutes\", near 9:30). Mrs Bell also saw her there.",
+        "secretLabel": "Known secret",
+        "knownSecret": "Private correspondence with Arthur Pembroke. She says it was emotional, not physical, and that they intended to leave England.",
+        "interviewHeading": "Interview excerpt (15 December)",
+        "interview": [
+          { "speaker": "Inspector", "text": "Did you want him dead?" },
+          { "speaker": "Lady Beatrice", "text": "I wanted my life back. There is a considerable difference." },
+          { "speaker": "Inspector", "text": "Do you know anything about the missing money?" },
+          { "speaker": "Lady Beatrice", "text": "Only what the whole house suspects. Mr Cross has been feeding that account of his for two years under that ridiculous name." },
+          { "speaker": "Inspector", "text": "Which name?" },
+          { "speaker": "Lady Beatrice", "text": "I could not tell you. Servants' gossip." }
+        ]
+      },
+      {
+        "id": "julian-cross",
+        "number": "02",
+        "name": "JULIAN CROSS",
+        "displayName": "Julian Cross",
+        "age": 32,
+        "role": "personal secretary",
+        "titleLine": "02 — JULIAN CROSS (32), personal secretary",
+        "summary": "Six years with Sir Edmund. Meticulous, reserved, trusted with confidential papers.",
+        "apparentMotive": "Sir Edmund had found \"deliberate interference\" in the accounts. An audit meant prison.",
+        "alibi": "In the library 9:00 PM to about 10:20 PM, working; heard the hall clock strike ten. Not seen continuously.",
+        "secretLabel": "Known secret",
+        "knownSecret": "Two years of embezzlement into a bank account under the name J. Carter. He says it was to repay a private debt.",
+        "interviewHeading": "Interview excerpt",
+        "interview": [
+          { "speaker": "Inspector", "text": "Would Sir Edmund have dismissed you?" },
+          { "speaker": "Cross", "text": "Sir Edmund did not dismiss people, Inspector. He destroyed them." }
+        ]
+      },
+      {
+        "id": "dr-marsh",
+        "number": "03",
+        "name": "DR ELIAS MARSH",
+        "displayName": "Dr Elias Marsh",
+        "age": 48,
+        "role": "physician (formerly Dr Vane)",
+        "titleLine": "03 — DR ELIAS MARSH (48), physician (formerly Dr Vane)",
+        "summary": "Fourteen years as Sir Edmund's doctor. Knew every medicine in the house.",
+        "apparentMotive": "Sir Edmund threatened to report him to the medical authorities over a patient's death.",
+        "alibi": "Left the dining room at 9:20, retired to his room with a headache until Mrs Bell called him at 10:45. No witness.",
+        "secretLabel": "Known secret",
+        "knownSecret": "He once falsified a medical certificate to conceal an injury Sir Edmund caused in a violent quarrel.",
+        "interviewHeading": "Interview excerpt",
+        "interview": [
+          { "speaker": "Inspector", "text": "Could you have killed him using your medical knowledge?" },
+          { "speaker": "Dr Marsh", "text": "Naturally. Knowing how a person dies does not mean I wish to cause it." }
+        ]
+      },
+      {
+        "id": "nora-finch",
+        "number": "04",
+        "name": "NORA FINCH",
+        "displayName": "Nora Finch",
+        "age": 26,
+        "role": "niece",
+        "titleLine": "04 — NORA FINCH (26), niece",
+        "summary": "Sir Edmund's ward. He paid for her education and mocked her painting. She believes he absorbed her late mother's inheritance.",
+        "apparentMotive": "Fury. She had threatened him openly.",
+        "alibi": "Drawing room with Lady Beatrice, except about ten minutes \"fetching a sketchbook\". Back shortly before the clock struck ten.",
+        "secretLabel": "Secret",
+        "knownSecret": "She was removing paintings that had been her mother's. One is already hidden in the old stables, and she carried it out through the snow that evening.",
+        "interviewHeading": "Interview excerpt",
+        "interview": [
+          { "speaker": "Inspector", "text": "Would you have killed him?" },
+          { "speaker": "Nora", "text": "I wanted him to look me in the eye and say what he had done." },
+          { "speaker": "Inspector", "text": "And did he?" },
+          { "speaker": "Nora", "text": "No." }
+        ]
+      },
+      {
+        "id": "thomas-reed",
+        "number": "05",
+        "name": "THOMAS REED",
+        "displayName": "Thomas Reed",
+        "age": 57,
+        "role": "head gardener",
+        "titleLine": "05 — THOMAS REED (57), head gardener",
+        "summary": "Thirty-one years on the estate. Sir Edmund planned to sell the land with the old greenhouse and gardens.",
+        "apparentMotive": null,
+        "alibi": "In the greenhouse securing storm-damaged frames until about 9:30, then the servants' quarters. Says Mrs Bell saw him before ten.",
+        "secretLabel": "Secret",
+        "knownSecret": "He grows monkshood in a restricted bed, and some is missing from it.",
+        "interviewHeading": "Interview excerpt",
+        "interview": [
+          { "speaker": "Inspector", "text": "It can kill a man." },
+          { "speaker": "Reed", "text": "So can a great many things in this house." }
+        ]
+      },
+      {
+        "id": "mrs-bell",
+        "number": "06",
+        "name": "MRS ADA BELL",
+        "displayName": "Mrs Ada Bell",
+        "age": 63,
+        "role": "housekeeper",
+        "titleLine": "06 — MRS ADA BELL (63), housekeeper",
+        "summary": "Twenty-two years with the family. Knows every habit in the house and prepared the evening water tray.",
+        "apparentMotive": "Feared dismissal; furious over Sir Edmund's threat to remove Quill.",
+        "alibi": "Kitchen 9:15–9:50, then checked the eastern windows around 10:20.",
+        "secretLabel": "Secret",
+        "knownSecret": "She secretly sends money to a former servant's daughter, against Sir Edmund's orders.",
+        "interviewHeading": "Interview excerpt",
+        "interview": [
+          { "speaker": "Inspector", "text": "Did you prepare his drink?" },
+          { "speaker": "Mrs Bell", "text": "I prepared the water tray. He did not always drink what I brought him." }
+        ]
+      },
+      {
+        "id": "arthur-pembroke",
+        "number": "07",
+        "name": "ARTHUR PEMBROKE",
+        "displayName": "Arthur Pembroke",
+        "age": 39,
+        "role": "solicitor",
+        "titleLine": "07 — ARTHUR PEMBROKE (39), solicitor",
+        "summary": "Arrived two days before the murder on \"estate business\". Uneasy whenever the will is mentioned.",
+        "apparentMotive": "Sir Edmund meant to expose an old financial arrangement that could ruin him professionally.",
+        "alibi": "Billiard room 9:00–10:00 PM, alone, then bed.",
+        "secretLabel": "Secret",
+        "knownSecret": "He is Lady Beatrice's confidant and was helping arrange her departure. He drafted a transfer-of-assets document that was never signed.",
+        "interviewHeading": "Interview excerpt",
+        "interview": [
+          { "speaker": "Inspector", "text": "You seem to have known him well." },
+          { "speaker": "Pembroke", "text": "Unfortunately, Inspector, I knew him professionally." }
+        ]
+      }
+    ]
+  },
+  "page3": {
+    "heading": "PAGE 3 — WITNESS STATEMENTS",
+    "statements": [
+      {
+        "id": "stmt-bell",
+        "suspectId": "mrs-bell",
+        "witness": "Mrs Bell",
+        "style": "handwritten",
+        "folio": "Folio A",
+        "text": "Dinner at 7:30. Sir Edmund was in a foul mood and announced at about 8:45 that he would retire to his study. I prepared a tray with water and a clean glass. I did not touch his medicine; he took it himself. At 9:40 by the hall clock I had just finished the silverware. At about 10:20 I went up to check the eastern windows. I knocked at 10:42 and called Mr Reed. I wrote up the duty book the next morning, from memory."
+      },
+      {
+        "id": "stmt-beatrice",
+        "suspectId": "lady-beatrice",
+        "witness": "Lady Beatrice",
+        "style": "typewritten",
+        "folio": "Folio B",
+        "text": "My husband left the table shortly before nine. I stayed with Nora. I fetched my shawl around half past nine and returned within a few minutes. I heard the clock strike ten. I did not go near my husband's study. He had made it perfectly clear he did not wish to speak to me."
+      },
+      {
+        "id": "stmt-nora",
+        "suspectId": "nora-finch",
+        "witness": "Nora Finch",
+        "style": "handwritten",
+        "folio": "Folio C",
+        "text": "I went upstairs for my sketchbook, away perhaps ten minutes. When I came back Aunt Beatrice was sitting by the fire; it was shortly before ten, before the clock struck. I heard footsteps on the western gallery and assumed it was Mr Cross. Uncle Edmund had asked me all that week whether I had noticed anything odd about his papers."
+      },
+      {
+        "id": "stmt-cross",
+        "suspectId": "julian-cross",
+        "witness": "Julian Cross",
+        "style": "typewritten",
+        "folio": "Folio D",
+        "text": "I was in the library all evening. At about 10:20 I heard raised voices from the eastern corridor; I did not investigate. I did not enter the study after dinner. The discrepancies in the accounts are entirely separate from his death."
+      },
+      {
+        "id": "stmt-marsh",
+        "suspectId": "dr-marsh",
+        "witness": "Dr Marsh",
+        "style": "typewritten",
+        "folio": "Folio E",
+        "text": "I prescribed digitalis tincture, six drops nightly in water. The bottle looked consistent with the prescription. Sir Edmund had been frightened for a week and had asked me to see him more often."
+      },
+      {
+        "id": "stmt-reed",
+        "suspectId": "thomas-reed",
+        "witness": "Thomas Reed",
+        "style": "handwritten",
+        "folio": "Folio F",
+        "text": "I was in the greenhouse for most of the evening. I heard someone near the eastern greenhouse after dinner but cannot say who. Growing a poisonous plant does not make a man a murderer."
+      },
+      {
+        "id": "stmt-pembroke",
+        "suspectId": "arthur-pembroke",
+        "witness": "Arthur Pembroke",
+        "style": "typewritten",
+        "folio": "Folio G",
+        "text": "I was in the billiard room until I heard the clock strike nine, then I went upstairs. I did not see anyone in the eastern corridor. I will not discuss private correspondence."
+      }
+    ]
+  },
+  "page4": {
+    "heading": "PAGE 4 — EVIDENCE ROOM",
+    "items": [
+      {
+        "id": "EV-01",
+        "title": "The medicine bottle",
+        "artefactType": "bottle-label",
+        "tagLabel": "EXHIBIT · STUDY DESK",
+        "text": "Brown glass, labelled \"DR E. VANE — DIGITALIS TINCTURE — SIX DROPS NIGHTLY\". About half full. Contents contain aconitine. A pale residue inside the neck matches digitalis. The glass shows rinse marks consistent with having been emptied and partly refilled. A single grey leather fibre was caught in the cork."
+      },
+      {
+        "id": "EV-02",
+        "title": "The pharmacy ledger",
+        "artefactType": "pharmacy-ledger",
+        "tagLabel": "EXHIBIT · VILLAGE APOTHECARY",
+        "special": "magnifier",
+        "text": "3 Dec: digitalis tincture sold to Dr Marsh. 11 Dec: aconite tincture sold to \"J. C.\", cash, with a request for a plain glass bottle without a label. The pharmacist says the buyer was gloved, wore a man's tweed cap and overcoat, spoke in a low voice, smelled strongly of lavender water, and gave the name \"Carter\". A bulge under the left glove suggested a large ring. He could not identify the buyer."
+      },
+      {
+        "id": "EV-03",
+        "title": "The pocket watch",
+        "artefactType": "watch-tag",
+        "tagLabel": "EXHIBIT · VICTIM'S HAND",
+        "text": "Found in Sir Edmund's hand. Mechanism sound, manually stopped at 9:17. A horologist confirms it kept accurate time earlier that day."
+      },
+      {
+        "id": "EV-04",
+        "title": "The hall clock",
+        "artefactType": "clock-note",
+        "tagLabel": "EXHIBIT · MAIN HALL",
+        "text": "Chimes the quarters and strikes the hours. Running seven minutes slow on 15 December; nothing suggests tampering. Every household alibi is anchored to it."
+      },
+      {
+        "id": "EV-05",
+        "title": "The unfinished letter",
+        "artefactType": "letter",
+        "tagLabel": "EXHIBIT · WRITING DESK",
+        "text": "\"Tomorrow I intend to put an end to this arrangement. The accounts are no longer merely irregular; I have found evidence of deliberate interference. I will speak to the solicitor in the morning. If he confirms what I suspect, certain people in this house will have considerable difficulty explaining themselves.\" Unsigned, no recipient."
+      },
+      {
+        "id": "EV-06",
+        "title": "The burned scrap",
+        "artefactType": "burned-scrap",
+        "tagLabel": "EXHIBIT · STUDY GRATE",
+        "special": "charred",
+        "fragment": "…not only the accounts. B. has been in my papers and I intend to…",
+        "text": "Recovered from the grate: \"…not only the accounts. B. has been in my papers and I intend to…\" The rest is ash. (B. could be Bell, Beatrice, or someone else.)"
+      },
+      {
+        "id": "EV-07",
+        "title": "The study key and door",
+        "artefactType": "key-tag",
+        "tagLabel": "EXHIBIT · STUDY CARPET",
+        "text": "One internal lock, one brass key, found on the carpet beside the chair. No tampering. Mrs Bell's master key does not fit the internal lock."
+      },
+      {
+        "id": "EV-08",
+        "title": "The paw print and the window",
+        "artefactType": "sketch-card",
+        "tagLabel": "EXHIBIT · EASTERN WINDOW",
+        "text": "Cat-sized print and a trace of dried mud by the eastern window, which was latched from inside. Sir Edmund habitually opened that window each dusk to let Miso in and fed him by hand."
+      },
+      {
+        "id": "EV-09",
+        "title": "The greenhouse record",
+        "artefactType": "garden-ledger",
+        "tagLabel": "EXHIBIT · GREENHOUSE",
+        "text": "Reed's ledger lists monkshood and notes stems cut on 8 December. No recipient recorded. Nora's studio holds a finished still-life of monkshood dated 9 December."
+      },
+      {
+        "id": "EV-10",
+        "title": "The 1921 will and the new draft",
+        "artefactType": "legal-deed",
+        "tagLabel": "EXHIBIT · SOLICITOR'S CASE",
+        "text": "In Pembroke's case: (a) Sir Edmund's existing will of 1921, leaving two-thirds of the estate to Lady Beatrice; (b) an unsigned draft dated 9 December cutting her to a modest allowance, dismissing Cross after an audit, returning Nora's mother's paintings, and replacing Dr Marsh; (c) a letter of instruction dated 9 December asking for a petition for divorce to be prepared, naming Pembroke as co-respondent, to be signed and filed on the morning of 15 December. If Sir Edmund died before signing, the 1921 will stands."
+      },
+      {
+        "id": "EV-11",
+        "title": "The servants' duty book",
+        "artefactType": "duty-book",
+        "tagLabel": "EXHIBIT · HOUSEKEEPER'S BOOK",
+        "special": "raking-light",
+        "text": "Entries for 14 December include: \"8:45 — Sir Edmund to study. 9:05 — Mr Cross requested access to study papers. 9:20 — Dinner service completed. 9:35 — Mrs Bell returned silverware. 10:20 — Eastern corridor checked. 10:42 — Study door forced.\" The Cross entry is in different ink. Under raking light the \"9\" is written over an earlier \"5\". A faint pencil entry on the facing page reads \"tea, 2 cups — Lady B.\" and has been half rubbed out."
+      },
+      {
+        "id": "EV-12",
+        "title": "The bank correspondence",
+        "artefactType": "bank-bundle",
+        "tagLabel": "EXHIBIT · SECRETARY'S DESK",
+        "text": "Letters in Julian Cross's desk about an account in the name J. Carter. Most recent transfer 10 December. A letter warns the account would be frozen on audit. The bundle is refolded out of order and smells of lavender water. The desk lock has fresh scratches."
+      },
+      {
+        "id": "EV-13",
+        "title": "The appointment diary and the motor log",
+        "artefactType": "diary-log",
+        "tagLabel": "EXHIBIT · DIARY & STABLES",
+        "text": "Sir Edmund's diary, kept by Cross, shows 11 December, 1:30–4:00 PM: dictation with Mr Cross in the study. Reed delivered logs at about 3 PM and saw both men. The stable-yard motor log shows the car taken to the village on 11 December, 2:10 PM, \"Lady B., Women's Institute parcels\", returned 4:20 PM."
+      },
+      {
+        "id": "EV-14",
+        "title": "Dr Marsh's medical note",
+        "artefactType": "prescription",
+        "tagLabel": "EXHIBIT · DISPENSARY SLIP",
+        "text": "\"Six drops nightly. Do not increase dosage. Bottle should last about twenty-one days.\" Dispensed 3 December. By 14 December the bottle should have been nearly full. It was half full."
+      },
+      {
+        "id": "EV-15",
+        "title": "Pembroke's letter to Lady Beatrice",
+        "artefactType": "private-letter",
+        "tagLabel": "EXHIBIT · BEDROOM BUREAU",
+        "text": "Found in her bedroom. Dated 10 December: \"He means to sign and file on the fifteenth. I can delay nothing. Whatever you decide, it will have to be settled before then.\""
+      }
+    ]
+  },
+  "page5": {
+    "heading": "PAGE 5 — OFFICIAL TIMELINE (as the police first saw it)",
+    "entries": [
+      { "id": "tl-01", "time": "7:30 PM", "event": "Dinner served." },
+      { "id": "tl-02", "time": "8:20 PM", "event": "Telephone lost." },
+      { "id": "tl-03", "time": "8:45 PM", "event": "Sir Edmund retires to the study." },
+      { "id": "tl-04", "time": "9:00 PM", "event": "Pembroke says he is in the billiard room." },
+      { "id": "tl-05", "time": "9:05 PM", "event": "Duty book: Cross requests study papers." },
+      { "id": "tl-06", "time": "9:17 PM", "event": "Sir Edmund's watch stops (taken as time of death)." },
+      { "id": "tl-07", "time": "9:20 PM", "event": "Dr Marsh retires with a headache." },
+      { "id": "tl-08", "time": "9:30 PM", "event": "Lady Beatrice and Nora separate briefly." },
+      { "id": "tl-09", "time": "9:40 PM", "event": "Mrs Bell hears the hall clock." },
+      { "id": "tl-10", "time": "10:00 PM", "event": "Cross and Nora hear the clock strike." },
+      { "id": "tl-11", "time": "10:20 PM", "event": "Raised voices in the eastern corridor; Mrs Bell checks windows." },
+      { "id": "tl-12", "time": "10:42 PM", "event": "Mrs Bell knocks; no answer." },
+      { "id": "tl-13", "time": "10:48 PM", "event": "Door forced." },
+      { "id": "tl-14", "time": "10:52 PM", "event": "Pronounced dead." },
+      { "id": "tl-15", "time": "11:15 PM", "event": "Police contacted through the neighbouring estate." }
+    ]
+  },
+  "page6": {
+    "heading": "PAGE 6 — INVESTIGATOR'S NOTES",
+    "groups": [
+      {
+        "title": "The victim",
+        "questions": [
+          { "number": 1, "id": "q-1", "text": "Why had Sir Edmund been afraid for a week?" },
+          { "number": 2, "id": "q-2", "text": "Who did he suspect had been \"in his papers\"?" },
+          { "number": 3, "id": "q-3", "text": "Why was he reading about aconite in his last minutes?" }
+        ]
+      },
+      {
+        "title": "The medicine",
+        "questions": [
+          { "number": 4, "id": "q-4", "text": "When was the bottle accessible to someone other than Sir Edmund?" },
+          { "number": 5, "id": "q-5", "text": "Who bought the aconite, and who could have known the name \"Carter\"?" },
+          { "number": 6, "id": "q-6", "text": "Why was the original label left on the bottle?" }
+        ]
+      },
+      {
+        "title": "The time",
+        "questions": [
+          { "number": 7, "id": "q-7", "text": "Does the stopped watch mark the death, or something else?" },
+          { "number": 8, "id": "q-8", "text": "Which clock were all the alibis built on?" },
+          { "number": 9, "id": "q-9", "text": "When was the duty book entry really made, and about which hour?" }
+        ]
+      },
+      {
+        "title": "The suspects",
+        "questions": [
+          { "number": 10, "id": "q-10", "text": "Who knocked at the study before Mrs Bell and said nothing?" },
+          { "number": 11, "id": "q-11", "text": "Whose secrets explain their lies, and whose explain the murder?" },
+          { "number": 12, "id": "q-12", "text": "Who gains only if Sir Edmund dies before 10 AM on 15 December?" }
+        ]
+      },
+      {
+        "title": "The room",
+        "questions": [
+          { "number": 13, "id": "q-13", "text": "Did the murderer ever need to be in the study that night?" }
+        ]
+      }
+    ],
+    "reminder": "Remember: when you rule out a suspect, say why with evidence, not feeling."
+  },
+  "page7": {
+    "heading": "PAGE 7 — HINT SYSTEM (three per suspect, increasingly direct)",
+    "tier1Hints": {
+      "lady-beatrice": "Notice that she is the only suspect who benefits from the exact timing of the death.",
+      "julian-cross": "Follow the initials, then follow the diary.",
+      "dr-marsh": "He knew exactly what was in the bottle, and that is why he would never have used it.",
+      "nora-finch": "Her anger is real.",
+      "thomas-reed": "The monkshood is a source, not a method.",
+      "mrs-bell": "She knows every routine but not every hour.",
+      "arthur-pembroke": "His reputation is at risk, but his lover's fortune is at risk more."
+    }
+  },
+  "page8": {
+    "heading": "PAGE 8 — CASE CLOSED",
+    "dateline": "ASHCOMBE HALL — 15 DECEMBER 1928",
+    "paragraphs": [
+      "Detective Missi, the statements are examined, the contradictions resolved, and the truth is out of the shadows of Ashcombe Hall.",
+      "Not every mystery is solved by the person with the strongest motive. Sometimes the answer lies with the person who understands the evidence well enough to make everyone else misread it.",
+      "Congratulations, Detective. You have closed the Blackthorn Affair."
+    ],
+    "personalMessageHeading": "A PERSONAL MESSAGE",
+    "statusLine": "CASE STATUS: CLOSED · INVESTIGATING OFFICER: DETECTIVE MISSI"
+  },
+  "accusationForm": {
+    "title": "Submit Your Findings to the Ashcombe Police Records Office",
+    "subtitle": "Case No. AH-1928-017 · Formal Statement of Deduction",
+    "questions": [
+      {
+        "id": "who",
+        "number": 1,
+        "prompt": "Who killed Sir Edmund Vale?",
+        "options": [
+          { "id": "lady-beatrice", "label": "Lady Beatrice Vale (wife)" },
+          { "id": "julian-cross", "label": "Julian Cross (personal secretary)" },
+          { "id": "dr-marsh", "label": "Dr Elias Marsh (physician)" },
+          { "id": "nora-finch", "label": "Nora Finch (niece)" },
+          { "id": "thomas-reed", "label": "Thomas Reed (head gardener)" },
+          { "id": "mrs-bell", "label": "Mrs Ada Bell (housekeeper)" },
+          { "id": "arthur-pembroke", "label": "Arthur Pembroke (solicitor)" }
+        ]
+      },
+      {
+        "id": "weapon",
+        "number": 2,
+        "prompt": "What was the weapon and how was it delivered?",
+        "options": [
+          { "id": "greenhouse-monkshood-water", "label": "Fresh monkshood stems from the greenhouse steeped into the evening water carafe prepared on the tray." },
+          { "id": "substituted-tincture", "label": "Aconitine, in aconite tincture substituted into the digitalis bottle after emptying about half and refilling it." },
+          { "id": "digitalis-overdose", "label": "An intentional overdose of Dr Marsh's prescribed digitalis tincture mixed into the water glass after dinner." },
+          { "id": "poisoned-dinner-wine", "label": "Aconite extract slipped into Sir Edmund's wine during the 7:30 PM dinner service before he retired." }
+        ]
+      },
+      {
+        "id": "motive",
+        "number": 3,
+        "prompt": "What was the motive?",
+        "options": [
+          { "id": "hide-embezzlement", "label": "To halt the morning audit that would expose two years of embezzlement into the J. Carter bank account and lead to prison." },
+          { "id": "conceal-medical-report", "label": "To stop Sir Edmund from reporting a patient's death and a falsified medical certificate to the medical authorities." },
+          { "id": "prevent-divorce-will", "label": "To stop the divorce petition and new will being signed on 15 December, so the culprit would inherit under the 1921 will." },
+          { "id": "reclaim-inheritance", "label": "Fury over an absorbed family inheritance, mockery, and the planned sale of the old greenhouse and estate gardens." },
+          { "id": "block-exposure-solicitor", "label": "To prevent Sir Edmund from exposing an old financial arrangement that would cause professional ruin." }
+        ]
+      },
+      {
+        "id": "lockedRoom",
+        "number": 4,
+        "prompt": "How was the locked-room puzzle solved?",
+        "options": [
+          { "id": "master-key-corridor", "label": "Mrs Bell's master key was used to secure the internal lock from the corridor after slipping the brass key under the door." },
+          { "id": "eastern-window-cat", "label": "The culprit exited through the eastern window used for Miso, leaving a muddy print and tripping the latch from outside." },
+          { "id": "self-locked-earlier-poison", "label": "Sir Edmund locked himself in; the poison had been placed hours earlier and the killer never needed to enter the study that night." },
+          { "id": "tampered-latch-spring", "label": "The brass lock mechanism was altered beforehand so it engaged automatically once the door was pulled shut from outside." }
+        ]
+      },
+      {
+        "id": "poisonLink",
+        "number": 5,
+        "prompt": "What links the culprit to the poison?",
+        "options": [
+          { "id": "initials-jc-bank-account", "label": "The initials \"J. C.\" and name \"Carter\" in the pharmacy ledger matching the holder of the embezzled bank account." },
+          { "id": "village-purchase-carter-alias", "label": "The village purchase as \"Carter\", a name known only to someone who had read Julian's bank letters, plus the motor log, lavender water and grey leather glove fibre." },
+          { "id": "doctor-label-prescription", "label": "The former name \"DR E. VANE\" printed on the medicine bottle paired with the 3 December pharmacy ledger sale." },
+          { "id": "cut-monkshood-stems", "label": "The missing monkshood stems cut on 8 December from the restricted bed recorded in the greenhouse ledger." }
+        ]
+      },
+      {
+        "id": "stoppedWatch",
+        "number": 6,
+        "prompt": "Why is the stopped watch misleading?",
+        "options": [
+          { "id": "broken-hall-clock-offset", "label": "It broke during a struggle and aligns with the hall clock running seven minutes slow, putting the attack at 9:24 PM instead of 9:17 PM." },
+          { "id": "staged-by-killer-late", "label": "The murderer wound the hands back and jammed the escapement at 10:20 PM to invalidate everyone's alibi." },
+          { "id": "generator-failure-delay", "label": "It stopped when the estate generator failed, concealing that the fatal encounter happened after 10:30 PM." },
+          { "id": "symptom-onset-self-stopped", "label": "Sir Edmund manually stopped the sound watch himself at 9:17 PM to mark the onset of symptoms; it is not the time of death." }
+        ]
+      },
+      {
+        "id": "julianInnocent",
+        "number": 7,
+        "prompt": "Why is Julian Cross not guilty?",
+        "options": [
+          { "id": "library-clock-ten", "label": "He was continuously observed working in the library from 9:00 PM to 10:20 PM until the hall clock struck ten." },
+          { "id": "purchase-alibi-and-505-visit", "label": "He could not have bought the aconite on 11 December (appointment diary and Reed's sighting at 3 PM), and he had no private access to the bottle (overwritten \"9:05\" duty book entry was originally 5:05 PM, with Sir Edmund present)." },
+          { "id": "raised-voices-witness", "label": "He overheard raised voices in the eastern corridor at 10:20 PM, proving two other people carried out the murder then." },
+          { "id": "no-knowledge-of-carter", "label": "He had no connection to the J. Carter account, and Sir Edmund's unfinished letter concerned an unrelated estate sale." }
+        ]
+      }
+    ]
+  }
+}
